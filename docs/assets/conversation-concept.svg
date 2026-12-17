@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">AXER AI conversation interface concept</title>
+  <desc id="desc">Conceptual intelligent conversation workspace</desc>
+  <rect width="600" height="420" rx="24" fill="#09090b"/>
+  <rect x="1" y="1" width="598" height="418" rx="23" fill="#0c0c0f" stroke="#27272a"/>
+  <rect x="22" y="22" width="556" height="376" rx="16" fill="#111113" stroke="#27272a"/>
+  <rect x="22" y="22" width="556" height="56" rx="16" fill="#121214"/>
+  <path d="M42 58V22" stroke="#27272a"/>
+  <path d="M54 38 64 60H58l-4-10-4 10h-6Z" fill="#8b5cf6"/>
+  <text x="78" y="55" fill="#fafafa" font-family="Segoe UI,Arial" font-size="15" font-weight="650">AXER Conversation</text>
+  <circle cx="548" cy="50" r="12" fill="#1c191f" stroke="#3f3f46"/>
+  <rect x="544" y="46" width="8" height="8" rx="2" fill="#a1a1aa"/>
+  <rect x="84" y="108" width="420" height="74" rx="14" fill="#18181b" stroke="#27272a"/>
+  <text x="104" y="138" fill="#71717a" font-family="Segoe UI,Arial" font-size="10" letter-spacing="2">YOU</text>
+  <text x="104" y="162" fill="#d4d4d8" font-family="Segoe UI,Arial" font-size="14">What should guide the first AXER prototype?</text>
+  <rect x="84" y="198" width="452" height="112" rx="14" fill="#15121a" stroke="#3f3f46"/>
+  <circle cx="108" cy="228" r="10" fill="#8b5cf6"/>
+  <text x="128" y="232" fill="#71717a" font-family="Segoe UI,Arial" font-size="10" letter-spacing="2">AXER AI</text>
+  <text x="128" y="262" fill="#d4d4d8" font-family="Segoe UI,Arial" font-size="13">Begin with one coherent workflow, clear context</text>
+  <text x="128" y="284" fill="#d4d4d8" font-family="Segoe UI,Arial" font-size="13">boundaries, and a memorable interaction model.</text>
+  <rect x="84" y="328" width="452" height="50" rx="12" fill="#0c0c0f" stroke="#3f3f46"/>
+  <text x="104" y="358" fill="#52525b" font-family="Segoe UI,Arial" font-size="13">Ask AXER anything…</text>
+  <circle cx="515" cy="353" r="13" fill="#8b5cf6"/>
+  <path d="m510 353 8-4-3 8Z" fill="#fff"/>
+</svg>

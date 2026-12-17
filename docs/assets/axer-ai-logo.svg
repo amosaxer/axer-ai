@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="150" viewBox="0 0 680 150" role="img" aria-labelledby="title desc">
+  <title id="title">AXER AI logo</title>
+  <desc id="desc">AXER AI wordmark with a geometric violet brand mark</desc>
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="150" rx="20" fill="#09090b"/>
+  <g transform="translate(34 26)">
+    <path d="M49 0 98 98H75L49 47 23 98H0Z" fill="url(#purple)"/>
+    <path d="M49 47 75 98H49V47Z" fill="#09090b" opacity=".28"/>
+    <path d="M49 47 23 98H49Z" fill="#fff" opacity=".16"/>
+  </g>
+  <text x="158" y="93" fill="#fafafa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="72" font-weight="650" letter-spacing="8">AXER</text>
+  <text x="500" y="93" fill="#a1a1aa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="72" font-weight="320" letter-spacing="5">AI</text>
+  <rect x="158" y="112" width="466" height="2" rx="1" fill="#27272a"/>
+  <rect x="158" y="112" width="112" height="2" rx="1" fill="#8b5cf6"/>
+</svg>

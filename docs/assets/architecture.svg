@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img" aria-labelledby="title desc">
+  <title id="title">AXER AI conceptual architecture</title>
+  <desc id="desc">Architecture diagram showing product, intelligence, context, data, and infrastructure layers</desc>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="520" rx="24" fill="#09090b"/>
+  <rect x="1" y="1" width="978" height="518" rx="23" fill="#0c0c0f" stroke="#27272a"/>
+  <text x="490" y="46" text-anchor="middle" fill="#fafafa" font-family="Segoe UI,Arial" font-size="20" font-weight="650">AXER AI · Conceptual System Architecture</text>
+  <text x="490" y="70" text-anchor="middle" fill="#71717a" font-family="Segoe UI,Arial" font-size="12">Boundaries for privacy, extensibility, and provider independence</text>
+  <g font-family="Segoe UI,Arial" font-size="13">
+    <rect x="74" y="112" width="832" height="82" rx="14" fill="#111113" stroke="#3f3f46"/>
+    <text x="96" y="142" fill="#a1a1aa" font-size="10" letter-spacing="2">PRODUCT EXPERIENCE</text>
+    <rect x="96" y="156" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="215" y="173" text-anchor="middle" fill="#d4d4d8">Conversation</text>
+    <rect x="360" y="156" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="479" y="173" text-anchor="middle" fill="#d4d4d8">Workspace</text>
+    <rect x="624" y="156" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="743" y="173" text-anchor="middle" fill="#d4d4d8">Research</text>
+    <line x1="490" y1="194" x2="490" y2="220" stroke="#52525b" stroke-width="2"/>
+    <polygon points="482,214 490,224 498,214" fill="#52525b"/>
+    <rect x="74" y="224" width="832" height="82" rx="14" fill="#15121a" stroke="#6d28d9"/>
+    <text x="96" y="254" fill="#a1a1aa" font-size="10" letter-spacing="2">INTELLIGENCE ORCHESTRATION</text>
+    <rect x="96" y="268" width="238" height="24" rx="8" fill="#1c191f"/>
+    <text x="215" y="285" text-anchor="middle" fill="#d4d4d8">Model Gateway</text>
+    <rect x="360" y="268" width="238" height="24" rx="8" fill="#1c191f"/>
+    <text x="479" y="285" text-anchor="middle" fill="#d4d4d8">Tool &amp; Agent Runtime</text>
+    <rect x="624" y="268" width="238" height="24" rx="8" fill="#1c191f"/>
+    <text x="743" y="285" text-anchor="middle" fill="#d4d4d8">Evaluation &amp; Policy</text>
+    <line x1="490" y1="306" x2="490" y2="332" stroke="#52525b" stroke-width="2"/>
+    <polygon points="482,326 490,336 498,326" fill="#52525b"/>
+    <rect x="74" y="336" width="832" height="82" rx="14" fill="#111113" stroke="#3f3f46"/>
+    <text x="96" y="366" fill="#a1a1aa" font-size="10" letter-spacing="2">CONTEXT AND DATA</text>
+    <rect x="96" y="380" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="215" y="397" text-anchor="middle" fill="#d4d4d8">AXER Brain</text>
+    <rect x="360" y="380" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="479" y="397" text-anchor="middle" fill="#d4d4d8">Retrieval &amp; Sources</text>
+    <rect x="624" y="380" width="238" height="24" rx="8" fill="#18181b"/>
+    <text x="743" y="397" text-anchor="middle" fill="#d4d4d8">User-Controlled Storage</text>
+  </g>
+  <rect x="74" y="442" width="832" height="42" rx="12" fill="#09090b" stroke="#27272a"/>
+  <rect x="74" y="442" width="832" height="5" rx="2" fill="url(#violet)" opacity=".8"/>
+  <text x="490" y="469" text-anchor="middle" fill="#71717a" font-family="Segoe UI,Arial" font-size="11">Security · Identity · Observability · Secrets · Infrastructure</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">AXER Research concept</title>
+  <desc id="desc">Conceptual research workspace with sources and synthesis</desc>
+  <rect width="600" height="420" rx="24" fill="#09090b"/>
+  <rect x="1" y="1" width="598" height="418" rx="23" fill="#0c0c0f" stroke="#27272a"/>
+  <rect x="22" y="22" width="556" height="376" rx="16" fill="#111113" stroke="#27272a"/>
+  <text x="44" y="56" fill="#fafafa" font-family="Segoe UI,Arial" font-size="15" font-weight="650">AXER Research</text>
+  <rect x="44" y="78" width="512" height="44" rx="10" fill="#0c0c0f" stroke="#27272a"/>
+  <circle cx="68" cy="100" r="7" fill="none" stroke="#71717a"/>
+  <line x1="73" y1="105" x2="81" y2="113" stroke="#71717a"/>
+  <text x="94" y="105" fill="#52525b" font-family="Segoe UI,Arial" font-size="12">Explore a topic…</text>
+  <rect x="44" y="142" width="164" height="210" rx="12" fill="#151517" stroke="#27272a"/>
+  <text x="62" y="170" fill="#71717a" font-family="Segoe UI,Arial" font-size="10" letter-spacing="2">SOURCES</text>
+  <g font-family="Segoe UI,Arial" font-size="12" fill="#d4d4d8">
+    <rect x="58" y="188" width="136" height="42" rx="8" fill="#1c191f" stroke="#3f3f46"/>
+    <text x="70" y="213">Source 01</text>
+    <rect x="58" y="238" width="136" height="42" rx="8" fill="#18181b" stroke="#27272a"/>
+    <text x="70" y="263">Source 02</text>
+    <rect x="58" y="288" width="136" height="42" rx="8" fill="#18181b" stroke="#27272a"/>
+    <text x="70" y="313">Source 03</text>
+  </g>
+  <rect x="224" y="142" width="332" height="210" rx="12" fill="#151517" stroke="#27272a"/>
+  <text x="244" y="170" fill="#71717a" font-family="Segoe UI,Arial" font-size="10" letter-spacing="2">SYNTHESIS</text>
+  <rect x="244" y="188" width="292" height="8" rx="4" fill="#3f3f46"/>
+  <rect x="244" y="208" width="256" height="8" rx="4" fill="#52525b"/>
+  <rect x="244" y="228" width="278" height="8" rx="4" fill="#3f3f46"/>
+  <line x1="244" y1="260" x2="536" y2="260" stroke="#27272a"/>
+  <circle cx="256" cy="286" r="6" fill="#8b5cf6"/>
+  <rect x="272" y="280" width="220" height="8" rx="4" fill="#52525b"/>
+  <circle cx="256" cy="314" r="6" fill="#52525b"/>
+  <rect x="272" y="308" width="188" height="8" rx="4" fill="#3f3f46"/>
+</svg>

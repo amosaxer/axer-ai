@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-labelledby="title desc">
+  <title id="title">AXER AI dashboard concept</title>
+  <desc id="desc">Conceptual dark application dashboard with navigation and intelligence cards</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111113"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8b5cf6" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity=".05"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="560" rx="24" fill="#09090b"/>
+  <rect x="1" y="1" width="978" height="558" rx="23" fill="url(#bg)" stroke="#27272a"/>
+  <rect x="22" y="22" width="936" height="516" rx="16" fill="#0c0c0f" stroke="#27272a"/>
+  <rect x="22" y="22" width="178" height="516" rx="16" fill="#111113" stroke="#27272a"/>
+  <g transform="translate(44 46)">
+    <path d="M18 0 36 40H26L18 22 10 40H0Z" fill="#8b5cf6"/>
+    <text x="48" y="29" fill="#fafafa" font-family="Segoe UI,Arial" font-size="20" font-weight="700" letter-spacing="3">AXER</text>
+  </g>
+  <g font-family="Segoe UI,Arial" font-size="13">
+    <rect x="38" y="112" width="146" height="42" rx="9" fill="#1c191f" stroke="#3f3f46"/>
+    <circle cx="58" cy="133" r="5" fill="#a78bfa"/>
+    <text x="72" y="138" fill="#e4e4e7">New intelligence</text>
+    <g fill="#a1a1aa">
+      <circle cx="58" cy="190" r="5"/>
+      <text x="72" y="195" fill="#d4d4d8">Conversations</text>
+      <circle cx="58" cy="232" r="5"/>
+      <text x="72" y="237" fill="#d4d4d8">AXER Brain</text>
+      <circle cx="58" cy="274" r="5"/>
+      <text x="72" y="279" fill="#d4d4d8">Research</text>
+    </g>
+  </g>
+  <text x="234" y="70" fill="#71717a" font-family="Segoe UI,Arial" font-size="12" letter-spacing="2">WORKSPACE</text>
+  <text x="234" y="104" fill="#fafafa" font-family="Segoe UI,Arial" font-size="30" font-weight="650">Good afternoon, Amos</text>
+  <text x="234" y="132" fill="#a1a1aa" font-family="Segoe UI,Arial" font-size="14">Where will your intelligence take you today?</text>
+  <rect x="234" y="158" width="286" height="154" rx="14" fill="#111113" stroke="#27272a"/>
+  <rect x="234" y="158" width="286" height="154" rx="14" fill="url(#glow)" opacity=".25"/>
+  <circle cx="266" cy="192" r="14" fill="#1c191f" stroke="#6d28d9"/>
+  <path d="M261 192h10M266 187v10" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="258" y="242" fill="#fafafa" font-family="Segoe UI,Arial" font-size="17" font-weight="650">Start a conversation</text>
+  <text x="258" y="268" fill="#a1a1aa" font-family="Segoe UI,Arial" font-size="12">Think, write, plan, or build</text>
+  <rect x="534" y="158" width="286" height="154" rx="14" fill="#111113" stroke="#27272a"/>
+  <circle cx="566" cy="192" r="14" fill="#1c191f" stroke="#52525b"/>
+  <circle cx="566" cy="192" r="5" fill="none" stroke="#c4b5fd"/>
+  <text x="558" y="242" fill="#fafafa" font-family="Segoe UI,Arial" font-size="17" font-weight="650">Explore with AXER Brain</text>
+  <text x="558" y="268" fill="#a1a1aa" font-family="Segoe UI,Arial" font-size="12">Recall, connect, and organize</text>
+  <rect x="834" y="158" width="104" height="154" rx="14" fill="#111113" stroke="#27272a"/>
+  <text x="854" y="192" fill="#71717a" font-family="Segoe UI,Arial" font-size="11">FOCUS</text>
+  <text x="854" y="224" fill="#fafafa" font-family="Segoe UI,Arial" font-size="24">—</text>
+  <text x="854" y="280" fill="#a1a1aa" font-family="Segoe UI,Arial" font-size="11">Personal</text>
+  <rect x="234" y="328" width="704" height="188" rx="14" fill="#111113" stroke="#27272a"/>
+  <text x="258" y="362" fill="#71717a" font-family="Segoe UI,Arial" font-size="11" letter-spacing="2">RECENT INTELLIGENCE</text>
+  <line x1="258" y1="382" x2="914" y2="382" stroke="#27272a"/>
+  <circle cx="268" cy="409" r="6" fill="#8b5cf6" opacity=".8"/>
+  <text x="288" y="414" fill="#d4d4d8" font-family="Segoe UI,Arial" font-size="13">Untitled exploration</text>
+  <text x="840" y="414" fill="#71717a" font-family="Segoe UI,Arial" font-size="12">Concept</text>
+  <line x1="258" y1="438" x2="914" y2="438" stroke="#27272a"/>
+  <circle cx="268" cy="465" r="6" fill="#52525b"/>
+  <text x="288" y="470" fill="#d4d4d8" font-family="Segoe UI,Arial" font-size="13">Workspace project</text>
+  <text x="840" y="470" fill="#71717a" font-family="Segoe UI,Arial" font-size="12">Concept</text>
+</svg>

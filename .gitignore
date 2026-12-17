@@ -1,0 +1,25 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Editors and tools
+.vscode/
+.idea/
+*.swp
+
+# Logs and local output
+*.log
+dist/
+build/
+coverage/
+
+# Local secrets
+*.pem
+*.key

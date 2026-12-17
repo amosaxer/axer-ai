@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">AXER AI brand mark</title>
+  <desc id="desc">A geometric letter A formed in electric violet</desc>
+  <defs>
+    <linearGradient id="g" x1="40" y1="20" x2="205" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ddd6fe"/>
+      <stop offset=".48" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#09090b"/>
+  <path d="M128 36 210 220H174L128 112l-46 108H46Z" fill="url(#g)"/>
+  <path d="m128 112 46 108h-46Z" fill="#09090b" opacity=".32"/>
+  <path d="M128 112 82 220h46Z" fill="#fff" opacity=".10"/>
+</svg>
